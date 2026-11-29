@@ -15,6 +15,37 @@ window.KP_STD_DETAILS = window.KP_STD_DETAILS || [
 ];
 window.KP_EVENTS = [
   {
+    slug: "dec5-ceo-office-ho-ho-hos",
+    category: "BBC",
+    url: "Dec5-CEO-Office-Ho-Ho-Hos.html",
+    name: "BBC CEO & OFFICE HO HO HOS",
+    tagline: "BBC ADULTS-ONLY LIFESTYLE PRIVATE PLAY PARTY",
+    intro: "A BBC adults-only lifestyle private play party. Christmas party season is officially here, and this Saturday we\u2019re turning the office Christmas party into something a lot less professional.",
+    date: "2026-12-05",
+    dateLabel: "Saturday, December 5, 2026",
+    time: "10:30 PM \u2013 4:00 AM",
+    prices: ["Single Men \u2014 $80", "Couples \u2014 $40", "Single Women \u2014 $10"],
+    location: "Near Brampton-Caledon Airport",
+    city: "Brampton, Ontario",
+    note: "Exact address sent only to verified guests. Do not go to any of our previous locations.",
+    fetlife: "",
+    doublelist: "",
+    ratio: "1024/1536",
+    details: [
+      { title: "A very inappropriate office Christmas party", image: "./Dec5-CEO-Office-Ho-Ho-Hos-Banner.webp", ratio: "1600/837", body: "Christmas party season is officially here, and this Saturday we\u2019re turning the office Christmas party into something a lot less professional.\n\nThink CEOs, assistants, secretaries, bosses, office crushes, Christmas lingerie, loosened ties, short skirts, dress shirts, Santa hats and whatever else you would definitely not wear to your actual company Christmas party.\n\nDress to theme if you want, but it is not mandatory. Come sexy, festive, dressed up, or just come looking good." },
+      { title: "The theme", body: "Sexy office wear\nSuits and ties\nSecretary looks\nChristmas lingerie\nSanta hats\nRed, green, black and gold\nStockings, heels and anything festive\n\nMake it as classy or as slutty as you want." },
+      { title: "The night", body: "Doors open at 10:30 PM and we\u2019re going until 4 AM.\n\nExpect music, drinks, Christmas vibes, socializing, flirting and play as the night gets later.\n\nCome with someone or come alone. You are welcome to mingle, meet people, watch, flirt, explore, play if there is mutual interest, or simply enjoy the party.\n\nThere is never any expectation to participate in anything just because you attend." },
+      { title: "Admission", body: "Single Men: $80\nCouples: $40\nSingle Women: $10" },
+      { title: "New location", image: "./Nov28-Airport-Badge.webp", ratio: "2172/724", body: "King Penthouse is now at our new private location near Brampton-Caledon Airport.\n\nThe exact address is not posted publicly and will only be sent directly to confirmed guests.\n\nPlease make sure you have the current address before leaving. Do not go to any of our previous locations.\n\nThere is plenty of private parking directly on the property." },
+      { title: "Address + verification", body: "This is a private event.\n\nGuests must be verified before receiving the exact address and arrival information.\n\nIf you are planning to attend and still need the address, message us directly on FetLife or WhatsApp.\n\nPlease only request the address if you genuinely plan on attending." },
+      { title: "Consent + privacy", body: "Ask before touching.\n\nSexy clothing, flirting, nudity or attending a play party is never automatic consent.\n\nA yes to one thing is not a yes to everything, and anyone can change their mind at any time.\n\nNo photos or videos of guests without their explicit permission.\n\nRespect other guests, their boundaries, the venue and the privacy of the community." },
+      { title: "See you Saturday", body: "BBC CEO & Office Ho Ho Hos\nBBC adults-only lifestyle private play party\nSaturday, December 5\n10:30 PM to 4:00 AM\nNear Brampton-Caledon Airport" }
+    ],
+    posterSrc: "./Dec5-CEO-Office-Ho-Ho-Hos.webp",
+    poster: "kp-poster-dec5-ceo-office-ho-ho-hos",
+    status: "active"
+  },
+  {
     slug: "dec26-boxing-day-unwrapped",
     category: "Holiday",
     url: "Dec26-Boxing-Day-Unwrapped.html",
@@ -29,12 +60,13 @@ window.KP_EVENTS = [
     city: "Brampton, Ontario",
     note: "Message us to get verified. Cash or e-transfer at the door.",
     fetlife: "https://fetlife.com/events/2026/12/26/king-penthouse-boxing-day-unwrapped-sj25gj",
+    eventbrite: "https://www.eventbrite.com/e/king-penthouse-boxing-day-unwrapped-tickets-2005599740814?aff=oddtdtcreator",
     doublelist: "",
     ratio: "1039/1514",
     details: [
       { title: "Boxing Day with the KP family", image: "./Dec26-Boxing-Day-Banner.webp", ratio: "1600/840", body: "Christmas with the family, Boxing Day with the KP family!\n\nNow that the Christmas dinners, family gatherings, and gift exchanges are over, it\u2019s time to come out and enjoy yourselves!\n\nJoin us for Boxing Day Unwrapped, our final Saturday night party of 2026. Let\u2019s get together, enjoy some good music, catch up with familiar faces, meet some new ones, and celebrate the holidays KP style." },
       { title: "What to wear", body: "Red, green, gold, Christmas lingerie, Santa hats, festive outfits, ribbons, or bows. Have fun with the theme!\n\nDressing up is encouraged but not mandatory." },
-      { title: "Admission", image: "./Dec26-Boxing-Day-Prices.webp", ratio: "1600/601", body: "Single Men: $80\nCouples: $40\nSingle Women: $10\n\nCash or e-transfer at the door." },
+      { title: "Admission", image: "./Dec26-Boxing-Day-Prices.webp", ratio: "1600/601", body: "Single Men: $80\nCouples: $40\nSingle Women: $10\n\nTickets are available on Eventbrite. Eventbrite charges extra fees \u2014 to avoid these, you can pay by e-transfer by contacting us directly on FetLife, WhatsApp or email.\n\nCash or e-transfer at the door." },
       { title: "Location & verification", body: "Our new location is next to Brampton-Caledon Airport.\n\nNew to KP? Message us to get verified before attending.\n\nPlease only request the address if you genuinely plan on coming. We are keeping track of no-shows to protect the privacy of our venue. If your plans change, please let us know." },
       { title: "A few reminders", body: "As always, consent, respect, and privacy are extremely important to us. Participation is entirely optional, and no photos or videos are permitted in the party area." },
       { title: "See you on Boxing Day", body: "Saturday, December 26, 2026\n10:30 PM to 4 AM\nNext to Brampton-Caledon Airport\n\nWe hope everyone has an amazing Christmas, and we\u2019re looking forward to spending the last Saturday of 2026 with you guys!\n\nMessage us to get verified!" }

@@ -84,6 +84,11 @@
           </div>
 
           <div style="margin-top:56px;display:grid;gap:16px;animation:iUp 1300ms cubic-bezier(.2,.75,.25,1) 350ms both">
+            <sc-if value="{{ hasEventbrite }}" hint-placeholder-val="{{ true }}">
+              <div style="font-family:'Outfit',sans-serif;font-weight:300;font-size:10px;letter-spacing:.46em;color:rgba(207,174,114,.9);text-align:center;padding-bottom:8px">TICKETS</div>
+              <a href="{{ eventbrite }}" target="_blank" rel="noopener" style="min-height:64px;display:flex;align-items:center;justify-content:center;gap:12px;border-radius:999px;border:1px solid rgba(207,174,114,1);background:linear-gradient(165deg,#DFC58C,#B8924F);font-family:'Outfit',sans-serif;font-weight:400;font-size:12px;letter-spacing:.3em;color:#1a1208;transition:all 600ms ease" style-hover="background:linear-gradient(165deg,#F0DEB6,#CFAE72);box-shadow:0 0 54px rgba(207,174,114,.35);color:#1a1208">BUY TICKETS ON EVENTBRITE ↗</a>
+              <p style="margin:4px 0 28px;text-align:center;font-family:'Outfit',sans-serif;font-weight:300;font-size:13px;line-height:1.8;color:rgba(237,228,214,.62);text-wrap:pretty">Eventbrite charges extra fees. To avoid them, pay by e-transfer by contacting us directly on FetLife, WhatsApp or email.</p>
+            </sc-if>
             <sc-if value="{{ hasLinks }}" hint-placeholder-val="{{ true }}"><div style="font-family:'Outfit',sans-serif;font-weight:300;font-size:10px;letter-spacing:.46em;color:rgba(207,174,114,.9);text-align:center;padding-bottom:8px">RSVP ON</div></sc-if>
             <sc-if value="{{ hasFetlife }}" hint-placeholder-val="{{ true }}">
               <a href="{{ fetlife }}" target="_blank" rel="noopener" style="min-height:64px;display:flex;align-items:center;justify-content:center;gap:12px;border-radius:999px;border:1px solid rgba(207,174,114,.5);background:rgba(207,174,114,.06);font-family:'Outfit',sans-serif;font-weight:300;font-size:12px;letter-spacing:.3em;color:#DFC58C;transition:all 600ms ease" style-hover="border-color:rgba(207,174,114,1);background:rgba(207,174,114,.14);color:#F7ECD3;box-shadow:0 0 54px rgba(207,174,114,.24)">FETLIFE EVENT PAGE ↗</a>
@@ -175,6 +180,8 @@ class Component extends DCLogic {
       hasNote: !!(ev.note || "").trim(),
       fetlife: ev.fetlife || "",
       hasFetlife: !!(ev.fetlife || "").trim(),
+      eventbrite: ev.eventbrite || "",
+      hasEventbrite: !!(ev.eventbrite || "").trim(),
       doublelist: ev.doublelist || "",
       hasDoublelist: !!(ev.doublelist || "").trim(),
       hasLinks: !!((ev.fetlife || "").trim() || (ev.doublelist || "").trim()),
