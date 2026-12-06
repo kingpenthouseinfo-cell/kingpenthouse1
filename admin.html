@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>KP Admin — Events</title>
+<style>
+body{margin:0;background:#07060a;color:#EDE4D6;font:14px/1.5 system-ui,sans-serif;padding:20px;max-width:760px;margin:auto}
+h1{font-weight:300;letter-spacing:.3em;color:#CFAE72;font-size:16px}
+input,textarea,select,button{width:100%;box-sizing:border-box;background:#120f18;color:#EDE4D6;border:1px solid rgba(207,174,114,.35);padding:10px;margin:4px 0 12px;font:inherit;border-radius:2px}
+button{cursor:pointer;background:rgba(207,174,114,.15)} button:hover{background:rgba(207,174,114,.3)}
+label{font-size:11px;letter-spacing:.15em;color:#CFAE72}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ev{border:1px solid rgba(207,174,114,.2);padding:10px;margin:8px 0;display:flex;gap:10px;align-items:center;justify-content:space-between}
+.ev button{width:auto;margin:0}.msg{color:#F0DEB6;min-height:20px}
+.d{border:1px dashed rgba(207,174,114,.3);padding:8px;margin-bottom:8px}
+</style></head><body>
+<h1>KING PENTHOUSE · EVENTS ADMIN</h1>
+<label>ADMIN PASSWORD</label><input id="pw" type="password" autocomplete="current-password">
+<button onclick="load()">Log in / refresh</button>
+<div class="msg" id="msg"></div>
+<h2 style="font-weight:300">Admin-added events</h2><div id="list"></div>
+<h2 style="font-weight:300" id="ftitle">Add event</h2>
+<form id="f" onsubmit="save(event)">
+<label>EVENT NAME *</label><input id="name" required>
+<div class="row"><div><label>DATE *</label><input id="date" type="date" required></div><div><label>TIME</label><input id="time" placeholder="10:30 PM – 4:00 AM"></div></div>
+<div class="row"><div><label>CATEGORY</label><input id="category" placeholder="BBC"></div><div><label>POSTER RATIO</label><input id="ratio" placeholder="4/5"></div></div>
+<label>TAGLINE</label><input id="tagline">
+<label>INTRO</label><textarea id="intro" rows="3"></textarea>
+<label>PRICES (one per line)</label><textarea id="prices" rows="3" placeholder="Single Men — $80&#10;Couples — $40&#10;Single Women — $10"></textarea>
+<div class="row"><div><label>LOCATION</label><input id="location" placeholder="Near Brampton-Caledon Airport"></div><div><label>CITY</label><input id="city" placeholder="Brampton, Ontario"></div></div>
+<label>NOTE</label><input id="note" placeholder="Exact address sent only to verified guests.">
+<div class="row"><div><label>FETLIFE URL</label><input id="fetlife"></div><div><label>DOUBLELIST URL</label><input id="doublelist"></div></div>
+<label>POSTER IMAGE (webp/jpg/png, max 4.5MB)</label><input id="file" type="file" accept="image/webp,image/jpeg,image/png">
+<input id="posterSrc" placeholder="…or paste an existing image path/URL, e.g. ./Dec5-Poster.webp">
+<label>DETAIL SECTIONS</label><div id="details"></div>
+<button type="button" onclick="addD()">+ Add section</button>
+<label>STATUS</label><select id="status"><option value="active">active</option><option value="hidden">hidden</option></select>
+<input id="slug" type="hidden">
+<button type="submit">Save event</button>
+</form>
+<script>
+const $=i=>document.getElementById(i);let EV=[];
+const hdr=()=>({"Content-Type":"application/json","x-admin-password":$("pw").value});
+const msg=t=>$("msg").textContent=t;
+function addD(t="",b=""){const d=document.createElement("div");d.className="d";d.innerHTML='<input placeholder="Title"><textarea rows="3" placeholder="Body"></textarea><button type="button" onclick="this.parentNode.remove()">remove</button>';d.children[0].value=t;d.children[1].value=b;$("details").appendChild(d)}
+async function load(){const r=await fetch("/.netlify/functions/kp-admin-events",{headers:hdr()});const j=await r.json();if(!j.ok)return msg(j.error||"Error");EV=j.events;render();msg("Logged in.")}
+function render(){$("list").innerHTML="";EV.forEach(e=>{const d=document.createElement("div");d.className="ev";d.innerHTML="<span></span><span></span>";d.children[0].textContent=e.date+" — "+e.name+(e.status==="hidden"?" (hidden)":"");const s=d.children[1];[["Edit",()=>edit(e)],["Delete",()=>del(e)]].forEach(([l,f])=>{const b=document.createElement("button");b.textContent=l;b.onclick=f;s.appendChild(b)});$("list").appendChild(d)})}
+const F=["name","date","time","category","ratio","tagline","intro","location","city","note","fetlife","doublelist","posterSrc","status","slug"];
+function edit(e){F.forEach(k=>$(k).value=e[k]||"");$("prices").value=(e.prices||[]).join("\n");$("details").innerHTML="";(e.details||[]).forEach(d=>addD(d.title,d.body));$("ftitle").textContent="Edit event";scrollTo(0,document.body.scrollHeight)}
+async function del(e){if(!confirm("Delete "+e.name+"?"))return;const r=await fetch("/.netlify/functions/kp-admin-events",{method:"DELETE",headers:hdr(),body:JSON.stringify({slug:e.slug})});const j=await r.json();if(j.ok){EV=j.events;render();msg("Deleted.")}else msg(j.error)}
+async function save(ev){ev.preventDefault();msg("Saving…");const body={};F.forEach(k=>body[k]=$(k).value);body.prices=$("prices").value.split("\n");
+body.details=[...$("details").children].map(d=>({title:d.children[0].value,body:d.children[1].value}));
+const f=$("file").files[0];if(f){const data=await new Promise(r=>{const x=new FileReader();x.onload=()=>r(x.result.split(",")[1]);x.readAsDataURL(f)});
+const u=await(await fetch("/.netlify/functions/kp-poster",{method:"POST",headers:hdr(),body:JSON.stringify({data,type:f.type})})).json();if(!u.ok)return msg(u.error||"Upload failed");body.posterSrc=u.url}
+const j=await(await fetch("/.netlify/functions/kp-admin-events",{method:"POST",headers:hdr(),body:JSON.stringify(body)})).json();
+if(!j.ok)return msg(j.error||"Error");EV=j.events;render();$("f").reset();$("details").innerHTML="";$("slug").value="";$("ftitle").textContent="Add event";msg("Saved! Live at /event.html?slug="+j.event.slug)}
+</script></body></html>
