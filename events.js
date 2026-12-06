@@ -13,7 +13,7 @@ window.KP_STD_DETAILS = window.KP_STD_DETAILS || [
   { title: "Verification & address", body: "King Penthouse events are private and the exact address is not posted publicly.\n\nGuests must complete our verification process before receiving event information. Once confirmed, the address and arrival instructions will be sent directly to you." },
   { title: "House rules", body: "Consent first.\nNo pressure.\nNo photos or videos without permission.\nRespect other guests.\nRespect the venue.\nMaintain good hygiene.\nClean up after yourself.\nPlay is never guaranteed." }
 ];
-window.KP_EVENTS = [
+window.KP_STATIC_EVENTS = [
   {
     slug: "dec5-ceo-office-ho-ho-hos",
     category: "BBC",
@@ -471,3 +471,22 @@ window.KP_EVENTS = [
     status: "active"
   }
 ];
+
+/* Events added through /admin.html are stored by the backend and merged in here.
+   KP_EVENTS is only set once the fetch settles (or fails), which the pages already wait for. */
+(function () {
+  var done = false;
+  function finish(extra) {
+    if (done) return; done = true;
+    var seen = {}, out = [];
+    window.KP_STATIC_EVENTS.concat(extra || []).forEach(function (ev) {
+      if (!ev || !ev.slug) return;
+      if (seen[ev.slug] !== undefined) { out[seen[ev.slug]] = ev; return; } // backend overrides static
+      seen[ev.slug] = out.length; out.push(ev);
+    });
+    window.KP_EVENTS = out;
+  }
+  setTimeout(function () { finish(); }, 3000);
+  fetch("/.netlify/functions/kp-events").then(function (r) { return r.ok ? r.json() : []; })
+    .then(function (j) { finish(Array.isArray(j.events) ? j.events : []); }, function () { finish(); });
+})();
