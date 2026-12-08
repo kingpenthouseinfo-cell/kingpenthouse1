@@ -120,7 +120,7 @@ window.KP_EVENTS = [
   },
   {
     "slug": "dec11-runway-after-dark",
-    "category": "Lifestyle",
+    "category": "BBC",
     "url": "Dec11-Runway-After-Dark.html",
     "name": "RUNWAY AFTER DARK",
     "tagline": "AIRPORT AFTER HOURS \u00b7 PRIVATE JET ENERGY",
@@ -261,7 +261,7 @@ window.KP_EVENTS = [
   },
   {
     slug: "dec26-boxing-day-unwrapped",
-    category: "Holiday",
+    category: "BBC",
     url: "Dec26-Boxing-Day-Unwrapped.html",
     name: "BOXING DAY UNWRAPPED",
     tagline: "OUR FINAL SATURDAY OF 2026",
