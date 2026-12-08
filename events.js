@@ -15,6 +15,57 @@ window.KP_STD_DETAILS = window.KP_STD_DETAILS || [
 ];
 window.KP_EVENTS = [
   {
+    "slug": "dec10-bbc-meet-greet",
+    "category": "BBC",
+    "url": "Dec10-BBC-Meet-Greet.html",
+    "name": "BBC MEET & GREET",
+    "tagline": "THURSDAY NIGHT \u00b7 FREE ENTRY",
+    "intro": "We\u2019re doing something a little different this Thursday. Instead of waiting for the weekend, we\u2019re opening up King Penthouse for a free BBC Meet & Greet night \u2014 more social and relaxed.",
+    "date": "2026-12-10",
+    "dateLabel": "Thursday, December 10, 2026",
+    "time": "9:00 PM \u2013 2:00 AM",
+    "prices": [
+      "FREE ENTRY"
+    ],
+    "location": "13691 McLaughlin Rd",
+    "city": "Cheltenham, ON L7C 2B2",
+    "note": "1 minute from Brampton Caledon Airport. Parking available at the property.",
+    "fetlife": "https://fetlife.com/events/2026/12/10/free-bbc-meet-greet-at-king-penthouse-so7oao",
+    "doublelist": "",
+    "ratio": "1024/1536",
+    "details": [
+      {
+        "title": "Something a little different",
+        "image": "./Dec10-BBC-Meet-Greet-Banner.webp",
+        "ratio": "1731/909",
+        "body": "We\u2019re doing something a little different this Thursday.\n\nInstead of waiting for the weekend, we\u2019re opening up King Penthouse for a free BBC Meet & Greet night.\n\nThis one is meant to be more social and relaxed. Come hang out, have a drink, meet some of the people you\u2019ve seen around the community, make new connections, flirt, and get comfortable with the space.\n\nWhether you\u2019ve been to King Penthouse before or you\u2019ve been following us for a while and haven\u2019t made it out yet, Thursday is a good night to finally come by."
+      },
+      {
+        "title": "Free entry",
+        "body": "Entry is completely FREE.\n\nNo cover charge for men, women, or couples."
+      },
+      {
+        "title": "What to expect",
+        "body": "This is a meet and greet, so the focus is on actually meeting people rather than walking into a room where everyone already knows each other.\n\nCome alone or bring someone with you.\n\nThere will be music, drinks, places to sit and socialize, and plenty of time to talk and see who you connect with.\n\nIf the chemistry goes somewhere, that\u2019s between consenting adults. There is never any expectation to play just because you attend."
+      },
+      {
+        "title": "Location",
+        "body": "We\u2019re at our new private warehouse location in Cheltenham, just 1 minute from Brampton Caledon Airport.\n\nFor this event, the address is:\n13691 McLaughlin Rd\nCheltenham, ON L7C 2B2\n\nThere is parking available directly at the property."
+      },
+      {
+        "title": "Consent + privacy",
+        "body": "Ask before touching.\n\nFlirting, revealing clothing, or attending a King Penthouse event is never automatic consent.\n\nNo photos or videos of guests without their permission.\n\nRespect the people around you, their boundaries, and the venue."
+      },
+      {
+        "title": "See you Thursday",
+        "body": "Thursday, December 10\n9 PM to 2 AM\nFREE ENTRY\n\nCome meet some new people and see what King Penthouse is about."
+      }
+    ],
+    "posterSrc": "./Dec10-BBC-Meet-Greet.webp",
+    "poster": "kp-poster-dec10-bbc-meet-greet",
+    "status": "active"
+  },
+  {
     "slug": "dec18-bbc-velvet",
     "category": "BBC",
     "url": "Dec18-BBC-Velvet.html",
