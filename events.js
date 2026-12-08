@@ -13,7 +13,170 @@ window.KP_STD_DETAILS = window.KP_STD_DETAILS || [
   { title: "Verification & address", body: "King Penthouse events are private and the exact address is not posted publicly.\n\nGuests must complete our verification process before receiving event information. Once confirmed, the address and arrival instructions will be sent directly to you." },
   { title: "House rules", body: "Consent first.\nNo pressure.\nNo photos or videos without permission.\nRespect other guests.\nRespect the venue.\nMaintain good hygiene.\nClean up after yourself.\nPlay is never guaranteed." }
 ];
-window.KP_STATIC_EVENTS = [
+window.KP_EVENTS = [
+  {
+    "slug": "dec18-bbc-velvet",
+    "category": "BBC",
+    "url": "Dec18-BBC-Velvet.html",
+    "name": "BBC VELVET",
+    "tagline": "VELVET \u00b7 SATIN \u00b7 GOLD \u00b7 ROYAL BLUE",
+    "intro": "This Friday we\u2019re bringing a little more luxury to King Penthouse with BBC Velvet. Think velvet, satin, deep reds, royal blues, gold, lingerie, suits, heels and jewelry.",
+    "date": "2026-12-18",
+    "dateLabel": "Friday, December 18, 2026",
+    "time": "10:30 PM \u2013 4:00 AM",
+    "prices": [
+      "Single Men \u2014 $80",
+      "Couples \u2014 $40",
+      "Ladies \u2014 $10"
+    ],
+    "location": "1 minute from Brampton Caledon Airport",
+    "city": "Brampton, Ontario",
+    "note": "Message us on FetLife or WhatsApp for the exact address.",
+    "fetlife": "https://fetlife.com/events/2026/12/18/king-penthouse-bbc-velvet-kbxacd",
+    "doublelist": "",
+    "ratio": "1024/1536",
+    "details": [
+      {
+        "title": "BBC Velvet",
+        "image": "./Dec18-BBC-Velvet-Banner.webp",
+        "ratio": "1731/909",
+        "body": "This Friday we\u2019re bringing a little more luxury to King Penthouse with BBC Velvet.\n\nThink velvet, satin, deep reds, royal blues, gold, lingerie, suits, heels, jewelry and anything that gives rich late-night energy.\n\nDressing to theme is encouraged but definitely not required. Come looking good, come comfortable, come with someone or come alone."
+      },
+      {
+        "title": "The night",
+        "body": "Expect music, drinks, socializing, flirting and the usual King Penthouse atmosphere as the night gets later.\n\nWhether you\u2019re coming to meet new people, reconnect with someone you already know, flirt, watch, explore, or just enjoy the party, there is never any expectation to participate in anything simply because you attend."
+      },
+      {
+        "title": "Admission",
+        "body": "Single Men: $80\nCouples: $40\nLadies: $10"
+      },
+      {
+        "title": "Location",
+        "body": "We are located just 1 minute from Brampton Caledon Airport.\n\nThe address shown on the flyer, 13691 McLaughlin Rd, Cheltenham, ON L7C 2B2, is the Brampton Caledon Airport address and is used as a location reference only. It is NOT the exact King Penthouse party address.\n\nPlease message us directly on FetLife or WhatsApp for the exact address before coming.\n\nIf you already have the address and plan on attending, send us a message with your approximate arrival time so we can organize the guest list."
+      },
+      {
+        "title": "Consent + privacy",
+        "body": "Ask before touching.\n\nFlirting, revealing clothing, nudity or attending a play party is never automatic consent.\n\nA yes to one thing is not a yes to everything, and anyone can change their mind at any time.\n\nNo photos or videos of other guests without their explicit permission.\n\nRespect everyone\u2019s boundaries, privacy and the venue."
+      },
+      {
+        "title": "See you Friday",
+        "body": "BBC Velvet\nFriday, December 18\n10:30 PM to 4:00 AM\n1 minute from Brampton Caledon Airport\nSingle Men $80 | Couples $40 | Ladies $10\n\nMessage us for the exact address."
+      }
+    ],
+    "posterSrc": "./Dec18-BBC-Velvet.webp",
+    "poster": "kp-poster-dec18-bbc-velvet",
+    "status": "active"
+  },
+  {
+    "slug": "dec11-runway-after-dark",
+    "category": "Lifestyle",
+    "url": "Dec11-Runway-After-Dark.html",
+    "name": "RUNWAY AFTER DARK",
+    "tagline": "AIRPORT AFTER HOURS \u00b7 PRIVATE JET ENERGY",
+    "intro": "Friday night we\u2019re doing Runway After Dark at King Penthouse. Think airport after hours, champagne, lingerie, dress shirts, heels, satin and late-night private jet energy.",
+    "date": "2026-12-11",
+    "dateLabel": "Friday, December 11, 2026",
+    "time": "10:30 PM \u2013 4:00 AM",
+    "prices": [
+      "Single Men \u2014 $80",
+      "Couples \u2014 $40",
+      "Ladies \u2014 $10"
+    ],
+    "location": "1 minute from Brampton Caledon Airport",
+    "city": "Brampton, Ontario",
+    "note": "Message us on FetLife or WhatsApp for the exact address.",
+    "fetlife": "https://fetlife.com/events/2026/12/11/king-penthouse-runway-after-dark-nkheiu",
+    "doublelist": "",
+    "ratio": "1122/1402",
+    "details": [
+      {
+        "title": "Airport after hours",
+        "image": "./Dec11-Runway-After-Dark-Banner.webp",
+        "ratio": "1733/907",
+        "body": "Friday night we\u2019re doing Runway After Dark at King Penthouse.\n\nThink airport after hours, champagne, lingerie, dress shirts, heels, satin, black, silver, blue, and anything that gives late-night private jet energy.\n\nYou do not have to dress to theme. Come however you feel good, come with someone, or come alone."
+      },
+      {
+        "title": "The night",
+        "body": "Expect music, drinks, socializing, flirting, and the usual King Penthouse atmosphere as the night gets later.\n\nThere is never any expectation to play just because you attend. Come meet people, hang out, watch, flirt, explore if there is mutual interest, or just enjoy the night."
+      },
+      {
+        "title": "Admission",
+        "body": "Single Men: $80\nCouples: $40\nLadies: $10"
+      },
+      {
+        "title": "Location",
+        "body": "We are located just 1 minute from Brampton Caledon Airport.\n\nThe address shown on the flyer, 13691 McLaughlin Rd, Cheltenham, ON L7C 2B2, is the Brampton Caledon Airport address and is used as a location reference only. It is NOT the exact King Penthouse party address.\n\nPlease message us directly on FetLife or WhatsApp for the exact address before coming.\n\nIf you already have the address and plan on attending, send us a message with your approximate arrival time so we can organize the guest list."
+      },
+      {
+        "title": "Consent + privacy",
+        "body": "Ask before touching.\n\nFlirting, revealing clothing, nudity, or being at a play party is never automatic consent.\n\nA yes to one thing is not a yes to everything, and anyone can change their mind at any time.\n\nNo photos or videos of other guests without their explicit permission.\n\nRespect everyone\u2019s boundaries, privacy, and the venue."
+      },
+      {
+        "title": "See you Friday",
+        "body": "Runway After Dark\nFriday, December 11\n10:30 PM to 4:00 AM\n1 minute from Brampton Caledon Airport\nSingle Men $80 | Couples $40 | Ladies $10\n\nMessage us for the exact address."
+      }
+    ],
+    "posterSrc": "./Dec11-Runway-After-Dark.webp",
+    "poster": "kp-poster-dec11-runway-after-dark",
+    "status": "active"
+  },
+  {
+    "slug": "dec12-bbc-masquerade",
+    "category": "BBC",
+    "url": "Dec12-BBC-Masquerade.html",
+    "name": "BBC MASQUERADE",
+    "tagline": "MASKS \u00b7 LACE \u00b7 FEATHERS \u00b7 GOLD",
+    "intro": "This Saturday we\u2019re doing BBC Masquerade at King Penthouse. Masks, lingerie, suits, heels, black, gold, red, feathers and lace.",
+    "date": "2026-12-12",
+    "dateLabel": "Saturday, December 12, 2026",
+    "time": "10:30 PM \u2013 4:00 AM",
+    "prices": [
+      "Single Men \u2014 $80",
+      "Couples \u2014 $40",
+      "Ladies \u2014 $10"
+    ],
+    "location": "1 minute from Brampton Caledon Airport",
+    "city": "Brampton, Ontario",
+    "note": "Message us on FetLife or WhatsApp for the exact address.",
+    "fetlife": "https://fetlife.com/events/2026/12/12/king-penthouse-bbc-masquerade-hgkjov",
+    "doublelist": "",
+    "ratio": "1024/1536",
+    "details": [
+      {
+        "title": "BBC Masquerade",
+        "image": "./Dec12-BBC-Masquerade-Banner.webp",
+        "ratio": "1774/887",
+        "body": "This Saturday we\u2019re doing BBC Masquerade at King Penthouse.\n\nMasks, lingerie, suits, heels, black, gold, red, feathers, lace, whatever fits the mood. Dress to theme if you want, but it is not mandatory."
+      },
+      {
+        "title": "The night",
+        "body": "Come with someone or come alone.\n\nExpect music, drinks, socializing, flirting, and the usual King Penthouse atmosphere as the night gets later."
+      },
+      {
+        "title": "Masks",
+        "body": "Masquerade masks are encouraged, but please remember that if your face is fully covered, admin may need to briefly see your face for verification when you arrive."
+      },
+      {
+        "title": "Admission",
+        "body": "Single Men: $80\nCouples: $40\nLadies: $10"
+      },
+      {
+        "title": "Location",
+        "body": "We are located just 1 minute from Brampton Caledon Airport.\n\nThe address shown on the flyer, 13691 McLaughlin Rd, Cheltenham, ON L7C 2B2, is the Brampton Caledon Airport address and is used as a location reference only. It is NOT the exact King Penthouse party address.\n\nPlease message us directly on FetLife or WhatsApp for the exact address before coming.\n\nIf you already have the address and plan on attending, send us a message with your approximate arrival time so we can organize the guest list."
+      },
+      {
+        "title": "Consent + privacy",
+        "body": "Ask before touching.\n\nFlirting, revealing clothing, nudity, or attending a play party is never automatic consent.\n\nNo photos or videos of guests without their explicit permission.\n\nRespect everyone\u2019s boundaries and privacy."
+      },
+      {
+        "title": "See you Saturday",
+        "body": "BBC Masquerade\nSaturday, December 12\n10:30 PM to 4:00 AM\n1 minute from Brampton Caledon Airport\n\nMessage us for the exact address."
+      }
+    ],
+    "posterSrc": "./Dec12-BBC-Masquerade.webp",
+    "poster": "kp-poster-dec12-bbc-masquerade",
+    "status": "active"
+  },
   {
     slug: "dec5-ceo-office-ho-ho-hos",
     category: "BBC",
@@ -471,22 +634,3 @@ window.KP_STATIC_EVENTS = [
     status: "active"
   }
 ];
-
-/* Events added through /admin.html are stored by the backend and merged in here.
-   KP_EVENTS is only set once the fetch settles (or fails), which the pages already wait for. */
-(function () {
-  var done = false;
-  function finish(extra) {
-    if (done) return; done = true;
-    var seen = {}, out = [];
-    window.KP_STATIC_EVENTS.concat(extra || []).forEach(function (ev) {
-      if (!ev || !ev.slug) return;
-      if (seen[ev.slug] !== undefined) { out[seen[ev.slug]] = ev; return; } // backend overrides static
-      seen[ev.slug] = out.length; out.push(ev);
-    });
-    window.KP_EVENTS = out;
-  }
-  setTimeout(function () { finish(); }, 3000);
-  fetch("/.netlify/functions/kp-events").then(function (r) { return r.ok ? r.json() : []; })
-    .then(function (j) { finish(Array.isArray(j.events) ? j.events : []); }, function () { finish(); });
-})();
