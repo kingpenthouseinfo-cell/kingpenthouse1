@@ -15,6 +15,61 @@ window.KP_STD_DETAILS = window.KP_STD_DETAILS || [
 ];
 window.KP_EVENTS = [
   {
+    "slug": "dec13-bbc-fluid-after-dark",
+    "category": "BBC",
+    "url": "Dec13-BBC-Fluid-After-Dark.html",
+    "name": "BBC FLUID AFTER DARK",
+    "tagline": "NO LABELS \u00b7 NO JUDGMENT \u00b7 NO PRESSURE",
+    "intro": "Join us this Sunday for BBC Fluid After Dark, a night where you can come as you are without having to explain yourself or put a label on your sexuality.",
+    "date": "2026-12-13",
+    "dateLabel": "Sunday, December 13, 2026",
+    "time": "10:00 PM \u2013 2:00 AM",
+    "prices": [
+      "Early Bird \u2014 $60 per person",
+      "At the Door \u2014 $70 per person"
+    ],
+    "location": "1 minute from Brampton Caledon Airport",
+    "city": "Brampton, Ontario",
+    "note": "Message us on FetLife or WhatsApp for the exact address.",
+    "fetlife": "https://fetlife.com/events/2026/12/13/king-penthouse-bbc-fluid-after-dark-5msyil",
+    "doublelist": "",
+    "whatsapp": "https://chat.whatsapp.com/IUCLT2RYOgnLbjaEOsB5YQ?s=qs&p=i&iam=2",
+    "ratio": "1024/1536",
+    "details": [
+      {
+        "title": "Come as you are",
+        "image": "./Dec13-BBC-Fluid-After-Dark-Banner.webp",
+        "ratio": "1731/909",
+        "body": "Join us this Sunday for BBC Fluid After Dark, a night where you can come as you are without having to explain yourself or put a label on your sexuality.\n\nWhether you're gay, bisexual, straight, bi-curious, transgender, non-binary, gender-fluid, or simply open-minded, you're welcome at KP.\n\nThis is an adults-only lifestyle and orgy event where everyone is free to socialize, meet new people and explore at their own comfort level.\n\nYou don't have to identify a certain way to attend, and you don't have to participate in anything you're not comfortable with."
+      },
+      {
+        "title": "Tickets",
+        "body": "Early Bird: $60 per person\nAt the Door: $70 per person\n\nEarly bird tickets can be purchased through Eventbrite or directly by e-transfer.\n\nIf you prefer to pay by e-transfer, simply message us on FetLife or WhatsApp for payment details."
+      },
+      {
+        "title": "Location",
+        "body": "Our private venue is located one minute from Brampton-Caledon Airport.\n\nAirport reference address:\n13691 McLaughlin Rd, Cheltenham, ON L7C 2B2\n\nPlease note that this is not the actual party address. Message us privately for the exact location.\n\nPlease only request the address if you genuinely plan on attending."
+      },
+      {
+        "title": "Consent, respect & privacy",
+        "body": "We want everyone to feel comfortable being themselves without judgment.\n\nConsent is mandatory, participation is always optional, and everyone's personal boundaries must be respected.\n\nNo photos or videos are permitted in the party area. A female admin will be available throughout the night if you have any questions or concerns."
+      },
+      {
+        "title": "Join the WhatsApp group",
+        "image": "./Dec13-Fluid-WhatsApp-QR.webp",
+        "ratio": "1308/1203",
+        "body": "Join our Fluid / No Labels WhatsApp group to stay in the loop for this event.\n\nScan the QR code or tap the JOIN THE WHATSAPP GROUP button above."
+      },
+      {
+        "title": "See you Sunday",
+        "body": "No labels required. No judgment. No pressure. Just be yourself.\n\nWe're looking forward to seeing everyone this Sunday!\n\nMessage us on FetLife or WhatsApp to get verified, purchase your early bird ticket, or request the address."
+      }
+    ],
+    "posterSrc": "./Dec13-BBC-Fluid-After-Dark.webp",
+    "poster": "kp-poster-dec13-bbc-fluid-after-dark",
+    "status": "active"
+  },
+  {
     "slug": "dec10-bbc-meet-greet",
     "category": "BBC",
     "url": "Dec10-BBC-Meet-Greet.html",
