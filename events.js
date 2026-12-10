@@ -44,7 +44,7 @@ window.KP_EVENTS = [
       },
       {
         "title": "Tickets",
-        "body": "Early Bird: $60 per person\nAt the Door: $70 per person\n\nEarly bird tickets can be purchased through Eventbrite or directly by e-transfer.\n\nIf you prefer to pay by e-transfer, simply message us on FetLife or WhatsApp for payment details."
+        "body": "Early Bird: $60 per person\nAt the Door: $70 per person\n\nEarly bird tickets can be purchased by e-transfer.\n\nMessage us on FetLife or WhatsApp for payment details."
       },
       {
         "title": "Location",
@@ -329,13 +329,13 @@ window.KP_EVENTS = [
     city: "Brampton, Ontario",
     note: "Message us to get verified. Cash or e-transfer at the door.",
     fetlife: "https://fetlife.com/events/2026/12/26/king-penthouse-boxing-day-unwrapped-sj25gj",
-    eventbrite: "https://www.eventbrite.com/e/king-penthouse-boxing-day-unwrapped-tickets-2005599740814?aff=oddtdtcreator",
+    eventbrite: "",
     doublelist: "",
     ratio: "1039/1514",
     details: [
       { title: "Boxing Day with the KP family", image: "./Dec26-Boxing-Day-Banner.webp", ratio: "1600/840", body: "Christmas with the family, Boxing Day with the KP family!\n\nNow that the Christmas dinners, family gatherings, and gift exchanges are over, it\u2019s time to come out and enjoy yourselves!\n\nJoin us for Boxing Day Unwrapped, our final Saturday night party of 2026. Let\u2019s get together, enjoy some good music, catch up with familiar faces, meet some new ones, and celebrate the holidays KP style." },
       { title: "What to wear", body: "Red, green, gold, Christmas lingerie, Santa hats, festive outfits, ribbons, or bows. Have fun with the theme!\n\nDressing up is encouraged but not mandatory." },
-      { title: "Admission", image: "./Dec26-Boxing-Day-Prices.webp", ratio: "1600/601", body: "Single Men: $80\nCouples: $40\nSingle Women: $10\n\nTickets are available on Eventbrite. Eventbrite charges extra fees \u2014 to avoid these, you can pay by e-transfer by contacting us directly on FetLife, WhatsApp or email.\n\nCash or e-transfer at the door." },
+      { title: "Admission", image: "./Dec26-Boxing-Day-Prices.webp", ratio: "1600/601", body: "Single Men: $80\nCouples: $40\nSingle Women: $10\n\nTo buy tickets in advance, pay by e-transfer by contacting us directly on FetLife, WhatsApp or email.\n\nCash or e-transfer at the door." },
       { title: "Location & verification", body: "Our new location is next to Brampton-Caledon Airport.\n\nNew to KP? Message us to get verified before attending.\n\nPlease only request the address if you genuinely plan on coming. We are keeping track of no-shows to protect the privacy of our venue. If your plans change, please let us know." },
       { title: "A few reminders", body: "As always, consent, respect, and privacy are extremely important to us. Participation is entirely optional, and no photos or videos are permitted in the party area." },
       { title: "See you on Boxing Day", body: "Saturday, December 26, 2026\n10:30 PM to 4 AM\nNext to Brampton-Caledon Airport\n\nWe hope everyone has an amazing Christmas, and we\u2019re looking forward to spending the last Saturday of 2026 with you guys!\n\nMessage us to get verified!" }
